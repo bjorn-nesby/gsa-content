@@ -1,26 +1,29 @@
-short_name: "cv"
-title: "Curriculum Vitae"
-subtitle: "Kort om Gudrun Steen-Andersen"
-header_image: ""
+lang:
+  - da
+  - de
+  - en
+weight: 10
+short_name: cv
+title: Curriculum Vitae
+subtitle: Gudrun Steen-Andersen
+header_image: ''
 text: |-
-  Født i 1950.\
-  Uddannet på Det Kongelige Danske Kunstakademi i København.\
-  Debuterede i 1983 på Kunstnernes Påskeudstilling.\
-  Medlem af Billedkunstnernes Forbund BKF.\
-  Fhv. medlem af lokal og central bestyrelse.\
+  Født i 1950.  
+  Uddannet på Det Kongelige Danske Kunstakademi i København.  
+  Debuterede i 1983 på Kunstnernes Påskeudstilling.  
+  Medlem af Billedkunstnernes Forbund BKF.  
+  Fhv. medlem af lokal og central bestyrelse.  
   Medlem af Dansk Billedhuggersamfund
 
   Arbejder i tre spor: Frie arbejder, udsmykninger og portrætbuster.
 
   ## Udvalgte frie arbejder
 
-  |  |  |
-  |---|---|
-  | 2005- 2019 | Mit hidtil største og mest omfattende frie arbejde er skulpturprojektet Perpetuum Mobile. Det er foreløbig blevet udstillet i installationsversion. Projektet involverer et samarbejde med en komponist og adskillige af Danmarks fremmeste tænkere i en fælles bestræbelse på at belyse og gentænke vores samfundsorden i et fremtidsscenarie. |
+  | 2005- 19 | Mit hidtil største og mest omfattende frie arbejde er skulpturprojektet Perpetuum Mobile. Det er foreløbig blevet udstillet i installationsversion. Projektet involverer et samarbejde med en komponist og adskillige af Danmarks fremmeste tænkere i en fælles bestræbelse på at belyse og gentænke vores samfundsorden i et fremtidsscenarie. |
   | 2016 | Satellite, hængeskulptur, akryl. |
-  | 2016 | Heads up! / installation, flere materialer. |
+  | 2016 | Heads up!  installation, flere materialer. |
   | 2002-3 | LysStof, skulpturserie, epoxy, bestående af tre svævende dobbeltskulpturer og en enkelt. |
-  | 1996 - 2000 |  |
+  | 1996 - 2000 | Skulpturcyklus De Profundis, voks og bronze, bestående af følgende værker: \n\n- Seerske\n- Vogter\n- Overlever\n- Det Gamle Menneske\n- Skygger (relief)\n- På Kanten (dobbeltskulptur)\n- Tre Udkast\n- Ecce Homo (vandkunst, fem skulpturer)\n- I Begyndelsen (dobbeltskulptur) |
   | 1993-94 | Banebørster, bronze. |
   | 1992-93 | Det Bærende Element, møtrikker. |
   | 1990-93 | Fuglekvinde, kobber. |
@@ -29,8 +32,6 @@ text: |-
 
   ## Udvalgte udsmykninger:
 
-  |  |  |
-  |---|---|
   | 2014 | Udsmykning uden titel, bronze, opstillet på kontorhotel i København, bestilt af Brink Serviced Offices. |
   | 2012 | Legende Barn, bronze. Skoleudsmykning. Bestilt af Fluxus ApS. Opstillet på Torstedskolen, Horsens. |
   | 2012 | På Kanten, dobbeltskulptur, bronze. Opstillet på Mathilde Fibigers Plads, Århus. Købt af Århus kommune 2001. |
@@ -44,8 +45,6 @@ text: |-
 
   ## Udvalgte officielle portrætter
 
-  |  |  |
-  |---|---|
   | 2025 | Portrætbuste af Professor emerita, dr.jur. Eva Smith, bronze. Opstillet på Juridisk Fakultet, Københavns Universitet. Finansieret af Kirsten og Niels Reisby Fonden |
   | 2020 | Portrætbuste, bronze, af forfatter Karin Michaëlis. Bestilt af Karin Michaëlis Selskabet, opstillet i Randers. |
   | 2013 | Portrætbuste, bronze, af H.K.H. Kronprinsesse Mary. Bestilt af Rømerfondet og doneret til ARoS Kunstmuseum. |
@@ -62,8 +61,6 @@ text: |-
 
   ## Udvalgte udstillinger
 
-  |  |  |
-  |---|---|
   | 2024 | Prisudstilling, Den Frie Udstillingsbygning |
   | 2020 | Pop-up Mixes, Aarhus |
   | 2019 | Installation Perpetuum Mobile - Pop-up udstillingsstedet Kalkværksvej 5B Aarhus |
@@ -133,28 +130,27 @@ text: |-
   YouTube: [Perpetuum Mobile – Talks on Migration](https://www.youtube.com/channel/UC3zBduK_ZGZ-qQUO6fdnDpw)
 
   [PDF-udgave](/files/cvg_dansk.pdf)
-weight: 10
-section: "about"
+section: about
 tags: []
 de:
+  title: Curriculum Vitae
+  subtitle: ''
   text: |-
-    1950 in Kopenhagen geboren.\
-    Studium an der Königliche Dänische Akademie der Bildenden Künste zu Kopenhagen.\
-    Debüttierte im Jahre 1983 bei der Kunstnernes Påskeudstilling.\
-    - Mitglied des Bildkünstler Verbandes BKF. Ehemaliges Mitglied lokales und centrales Vervaltungsrat.\
+    - 1950 in Kopenhagen geboren.
+    - Studium an der Königliche Dänische Akademie der Bildenden Künste zu Kopenhagen.
+    - Debüttierte im Jahre 1983 bei der Kunstnernes Påskeudstilling.
+    - Mitglied des Bildkünstler Verbandes BKF. Ehemaliges Mitglied lokales und centrales Vervaltungsrat.
     - Mitglied der Dänische Bildhauergesellschaft.
 
     Arbeitet in drei Spuren: Freie Arbeiten, Ausschmückungen und Portraitbusten.
 
-    ## Ausgewählte freie Arbeiten:
+    ## Ausgewählte freie Arbeiten
 
-    |  |  |
-    |---|---|
-    | 2005-2019 |  |
+    | 2005-19 | Perpetuum Mobile |
     | 2016 | Satellit, hängende Skulptur, akryl. |
     | 2016 | Heads up! / Installation. |
     | 2002-3 | LichtStof, Skulpturserie, epoxy, von drei schwebenden Doppelskulpturen und ein einzig bestehend. |
-    | 1996-2000 | Skulpturcyklus De Profundis, Wachs und Bronze, nachstehende Werke umfassend: <br>\* Seeress <br>\* Guard <br>\* Survivor <br>\* Ancient Man <br>\* Shadows (Relief) <br>\* On the Edge (Skulpturengruppe, zwei skulpturen). <br>\* Three Essays <br>\* Ecce Homo (Skulpturengruppe fünf Skulpturen in Wasserbecken,) <br>\* In the Beginning (Skulpturengruppe, zwei skulpturen). |
+    | 1996-2000 | Skulpturcyklus De Profundis, Wachs und Bronze, nachstehende Werke umfassend:  \n\n- Seeress\n- Guard\n- Survivor\n- Ancient Man\n- Shadows (Relief)\n- On the Edge (Skulpturengruppe, zwei skulpturen)\n- Three Essays\n- Ecce Homo (Skulpturengruppe fünf Skulpturen in Wasserbecken,)\n- In the Beginning (Skulpturengruppe, zwei skulpturen). |
     | 1993-94 | Rauhe Bahnburschen, Bronze. (Skulpturengruppe, zwei skulpturen). |
     | 1992-93 | Caryatid, Muttern. |
     | 1990-93 | Vogelfrau, Kupfer. |
@@ -163,8 +159,6 @@ de:
 
     ## Ausgewählte Ausschmückungen:
 
-    |  |  |
-    |---|---|
     | 2014 | Ausschmückung, Bronze, in einem Office Hotel in Copenhagen. Bestellt von Brink Serviced Offices. |
     | 2012 | Spielendes Mädchen, Bronze. Schuleausschmückung, bestellt vom Fluxus ApS, aufgestellt auf den Torsted Schule, Horsens. |
     | 2012 | On the Edge, Doppelskulptur, Bronze. Erworben von Århus Kommune 2001. Aufgestellt auf Mathilde Fibigers Plads, Århus. |
@@ -178,8 +172,6 @@ de:
 
     ## Ausgewählte offizielle portraits:
 
-    |  |  |
-    |---|---|
     | 2025 | Portraitbuste, Bronze, von Professor emerita, dr.jur. Eva Smith. Im Juridisk Fakultet, Københavns Universitet aufgestellt. Finanziert von 'Kirsten og Niels Reisby Fonden' |
     | 2020 | Portraitbuste, Bronze, von Schriftsteller Karin Michaëlis. Bestellt von der Karin Michaëlis Gesellschaft und in Randers aufgestellt. |
     | 2013 | Portraitbuste, Bronze, von I.K.H. Kronprinsesse Mary. Bestellt von der Rømer Stiftung. Im AroS Kunstmuseum, Aarhus aufgestellt. |
@@ -196,8 +188,6 @@ de:
 
     ## Ausstellungen
 
-    |  |  |
-    |---|---|
     | 2024 | Prisudstilling, Den Frie Udstillingsbygning |
     | 2020 | Pop-up Mixes, Aarhus |
     | 2019 | Installation Perpetuum Mobile - Pop-up udstillingsstedet Kalkværksvej 5B Aarhus |
@@ -281,30 +271,27 @@ de:
 
     [PDF-Version](/files/cvg_tysk.pdf)
 en:
+  title: Curriculum Vitae
+  subtitle: ''
   text: |-
-    Born 1950 in Copenhagen.\
-    Educated at The Royal Danish Academy of Fine Arts in Copenhagen.\
-    Made her début in 1983 at Kunstnernes Påskeudstilling (Artist's Easter Exhibition).\
-    - Member of Visual Artists' Society. Former member of local and central board.\
-    - Member of  Sculptors' Society.
+    Born 1950 in Copenhagen.  Educated at The Royal Danish Academy of Fine Arts in Copenhagen.  
+    Made her début in 1983 at Kunstnernes Påskeudstilling (Artist's Easter Exhibition).  
+    Member of Visual Artists' Society. Former member of local and central board.  
+    Member of  Sculptors' Society.
 
     Work is following three paths: Free works, site specific commissions, and portrait busts.
 
     ## Selected free works
-
-    |  |  |
     |---|---|
-    | 2005-19 |  |
+    | 2005-19 | Perpetuum Mobile |
     | 2016 | Satellite, hanging sculpture, acrylic. |
     | 2016 | Heads up! / Installation, various materials. |
     | 2002-3 | LightMatter, Sculpture series, epoxy, consisting of three floating double sculptures and one single. |
-    | 1996 - 2000 | Sculpture cycle De Profundis, bronze, wax, consisting of following works: <br>\* Seeress <br>\* Guard <br>\* Ancient Man <br>\* Survivor <br>\* Shadows (bas relief) <br>\* Three Essays (three sculptures) <br>\* On the Edge (sculpture group, two sculptures) <br>\* Ecce Homo (sculpture group, five sculptures) <br>\* In the Beginning (sculpture group, two sculptures) |
+    | 1996 - 2000 | Sculpture cycle De Profundis, bronze, wax, consisting of following works:  <br/>* Seeress  <br/>* Guard  <br/>* Ancient Man  <br/>* Survivor  <br/>* Shadows (bas relief)  <br/>* Three Essays (three sculptures)  <br/>* On the Edge (sculpture group, two sculptures)  <br/>* Ecce Homo (sculpture group, five sculptures)  <br/>* In the Beginning (sculpture group, two sculptures) |
     | 1990-93 | Bird Woman, copper. Purchased by and exhibited in the HK Domicile, Copenhagen. |
     | 1990 | Centaur, zinc and copper. Private collection. |
 
     ## Selected official portraits
-
-    |  |  |
     |---|---|
     | 2025 | Portrait bust, bronze, of Professor emerita, dr.jur. Eva Smith. Exhibited at the Juridisk Fakultet, Copenhagen University. Commissioned by the Kirsten and Niels Reisby Foundation. |
     | 2020 | Portrait bust, bronze, of the novelist Karin Michaëlis. Commissioned by The Karin Michaëlis Society, exhibited in Randers. |
@@ -315,12 +302,10 @@ en:
     | 1999 | Unicorn, bronze. Commissioned by and exhibited at the Steno Museum, Aarhus. |
     | 1993-94 | Railway Hands, bronze. |
     | 1992-93 | Caryatid, stainless steel nuts. |
-    | 1988-89 | Growing Pains, bronze. Commissioned by themunicipality of Aarhus. Exhibited outside the Aarhus Concert Hall. |
+    | 1988-89 | Growing Pains, bronze. Commissioned by the municipality of Aarhus. Exhibited outside the Aarhus Concert Hall. |
     | 1984-87 | Myths on Primitivity, two life-size sculpture groups, polychrome plaster. |
 
     ## Selected commissions
-
-    |  |  |
     |---|---|
     | 2014 | Without Title, bronze for office Hotel in Copenhagen, commissioned by Brink Serviced Offices. |
     | 2012 | Child Playing, bronze. Commissioned by FluxusApS, exhibited at Torstedskolen, Horsens. |
@@ -334,8 +319,6 @@ en:
     | 1984-87 | Myths of Primitiveness, polychrome plaster. Two life size sculpture groups of five, commissioned by Moesgaard Museum. |
 
     ## Selected official portraits:
-
-    |  |  |
     |---|---|
     | 2020 | Portrait bust, bronze, of the novelist Karin Michaëlis. Commissioned by The Karin Michaëlis Society, exhibited in Randers. |
     | 2013 | Portrait bust, bronze, of H.R.H. Crown Princess Mary. Sponsored by Rømerfondet, and exhibited at Aarhus Art Museum, ARoS. |
@@ -353,8 +336,6 @@ en:
     - Frederiksborg Museum
 
     ## Selected exhibitions
-
-    |  |  |
     |---|---|
     | 2024 | Prisudstilling, Den Frie Udstillingsbygning |
     | 2020 | Pop-up Mixes, Aarhus |
@@ -425,10 +406,10 @@ en:
     Preface to presentation folder / lecturer Tage Hind1996\
     Unveiling of Railway Hands, Aarhus Stiftstidende\
     Portrait of the artist, GALLERI 11, DR TV: 14.04.1994, 20.12.1994\
-    Portrait of the artist, Kristeligt Dagblad\
-    Portrait of the artist, Morgenavisen Jyllandsposten\
-    Portrait of the artist, Aarhus Stiftstidende\
-    Article in the theme-book "The Dane and the Noble Savage " by G.S-A, Hovedland \* Moesgård 1987 (In Danish only)\
+    Portrait of the artist, Kristeligt Dagblad
+    Portrait of the artist, Morgenavisen Jyllandsposten
+    Portrait of the artist, Aarhus Stiftstidende
+    Article in the theme-book "The Dane and the Noble Savage " by G.S-A, Hovedland \* Moesgård 1987 (In Danish only)
     Reviews of Myths of Primitiveness, various newspapers.
 
     ## Links

@@ -1,29 +1,35 @@
-id: "port1_thorkild"
-name: "Thorkild Simonsen"
-weight: 30
+lang:
+  - da
+  - de
+  - en
+weight: 16
+id: port1_thorkild
+name: Thorkild Simonsen
 description: |-
   Værknavn: Thorkild Simonsen\
   Materialer: bronze\
   Højde: oversize\
   Placering: Musikhuset i Århus
 images:
-  - "/images/port1_thorkild.jpg"
+  - /images/port1_thorkild.jpg
 thumbnail:
-  image: "/images/port1_thorkild.jpg"
-  x: 0.0
+  image: /images/port1_thorkild.jpg
+  x: 0
   y: 0.087
-  size: 1.0
+  size: 1
 collections:
-  - "portraits"
+  - portraits
 tags:
-  - "official_portraits"
+  - official_portraits
 de:
+  weight: 16
   description: |-
     Werkname: Thorkild Simonsen\
     Materialien: Bronze\
     Höhe: oversize\
     Standort: Aarhuser Musikhaus
 en:
+  weight: 16
   description: |-
     Name: Thorkild Simonsen\
     Materials: Bronze\

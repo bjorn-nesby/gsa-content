@@ -1,15 +1,24 @@
-id: "port2_simon2"
-name: "Simon"
-weight: 1080
-description: ""
+lang:
+  - da
+weight: 38
+id: port2_simon2
+name: Simon
+description: |-
+  Værknavn: Simon
+
+  Materialer: voks
+
+  Højde: oversize
+
+  Placering: værksted
 images:
-  - "/images/port2_simon2_1520x2328.jpg"
+  - /images/port2_simon2_1520x2328.jpg
 thumbnail:
-  image: "/images/port2_simon2_1520x2328.jpg"
+  image: /images/port2_simon2_1520x2328.jpg
   x: 0.0571
   y: 0.0556
   size: 0.8977
 collections:
-  - "portraits"
+  - portraits
 tags:
-  - "private_portraits"
+  - private_portraits

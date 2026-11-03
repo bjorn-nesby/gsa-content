@@ -1,29 +1,35 @@
-id: "port1_eva_smith"
-name: "Eva Smith"
-weight: 101
+lang:
+  - da
+  - de
+  - en
+weight: 29
+id: port1_eva_smith
+name: Eva Smith
 description: |-
   Værknavn: Professor emerita, dr.jur. Eva Smith\
   Materialer: bronze\
   Placering: Juridisk Fakultet, Københavns Universitet\
   Finansieret af Kirsten og Niels Reisby Fonden
 images:
-  - "/images/port1_eva_smith_2x.jpg"
+  - /images/port1_eva_smith_2x.jpg
 thumbnail:
-  image: "/images/port1_eva_smith_2x.jpg"
+  image: /images/port1_eva_smith_2x.jpg
   x: 0.0811
   y: 0.02
   size: 0.8438
 collections:
-  - "portraits"
+  - portraits
 tags:
-  - "official_portraits"
+  - official_portraits
 de:
+  weight: 29
   description: |-
     Werkname: Professor emerita, dr.jur. Eva Smith\
     Materialien: bronze\
     Standort: Juridisk Fakultet, Københavns Universitet\
     Finansieret af Kirsten og Niels Reisby Fonden
 en:
+  weight: 29
   description: |-
     Name: Professor emerita, dr.jur. Eva Smith\
     Materials: Bronze\

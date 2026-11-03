@@ -1,29 +1,35 @@
-id: "poul_schluter"
-name: "Poul Schlüter"
-weight: 20
+lang:
+  - da
+  - de
+  - en
+weight: 13
+id: poul_schluter
+name: Poul Schlüter
 description: |-
   Værknavn: Poul Schlüter\
   Materialer: bronze\
   Højde: oversize\
   Placering: Tønder og Folketinget
 images:
-  - "/images/port1_poul.jpg"
+  - /images/port1_poul.jpg
 thumbnail:
-  image: "/images/port1_poul.jpg"
+  image: /images/port1_poul.jpg
   x: 0.125
   y: 0.0196
   size: 0.7807
 collections:
-  - "portraits"
+  - portraits
 tags:
-  - "official_portraits"
+  - official_portraits
 de:
+  weight: 13
   description: |-
     Werkname: Poul Schlüter\
     Materialien: Bronze\
     Höhe: oversize\
     Standort: Tondern
 en:
+  weight: 13
   description: |-
     Name: Poul Schlüter\
     Materials: Bronze\

@@ -1,27 +1,33 @@
-id: "port_jacob_a_riis"
-name: "Jacob A. Riis"
-weight: 110
+lang:
+  - da
+  - de
+  - en
+weight: 30
+id: port_jacob_a_riis
+name: Jacob A. Riis
 description: |-
   Værknavn: Jacob A. Riis\
   Materialer: bronze\
   Placering: Ribe
 images:
-  - "/images/port_jacob_a_riis.jpg"
+  - /images/port_jacob_a_riis.jpg
 thumbnail:
-  image: "/images/port_jacob_a_riis.jpg"
+  image: /images/port_jacob_a_riis.jpg
   x: 0.0571
   y: 0.037
   size: 0.9118
 collections:
-  - "portraits"
+  - portraits
 tags:
-  - "official_portraits"
+  - official_portraits
 de:
+  weight: 30
   description: |-
     Werkname: Jacob A. Riis\
     Materialien: Bronze\
     Standort: Ribe
 en:
+  weight: 30
   description: |-
     Name: Jacob A. Riis\
     Materials: Bronze\

@@ -1,19 +1,34 @@
-id: "port2_selvportraet"
-name: "Selvportræt"
-weight: 1080
-description: ""
+lang:
+  - da
+  - de
+  - en
+weight: 39
+id: port2_selvportraet
+name: Selvportræt
+description: |-
+  Værknavn: Gudrun
+
+  Materialer: patineret gips
+
+  Højde: oversize
+
+  Placering: værksted
 images:
-  - "/images/port2_selvportraet_1520x2210.jpg"
+  - /images/port2_selvportraet_1520x2210.jpg
 thumbnail:
-  image: "/images/port2_selvportraet_1520x2210.jpg"
-  x: 0.0
+  image: /images/port2_selvportraet_1520x2210.jpg
+  x: 0
   y: 0.0435
-  size: 1.0
+  size: 1
 collections:
-  - "portraits"
+  - portraits
 tags:
-  - "private_portraits"
+  - private_portraits
 de:
-  name: "Selbstporträt"
+  weight: 39
+  name: Selbstporträt
+  description: ''
 en:
-  name: "Self portrait"
+  weight: 39
+  name: Self portrait
+  description: ''

@@ -1,29 +1,35 @@
-id: "port2_poul"
-name: "Paul"
-weight: 1060
+lang:
+  - da
+  - de
+  - en
+weight: 36
+id: port2_poul
+name: Paul
 description: |-
   Værknavn: Poul\
   Materialer: patineret gips\
   Højde: oversize\
   Placering: værksted
 images:
-  - "/images/port2_poul.jpg"
+  - /images/port2_poul.jpg
 thumbnail:
-  image: "/images/port2_poul.jpg"
+  image: /images/port2_poul.jpg
   x: 0.1429
   y: 0.0811
   size: 0.5063
 collections:
-  - "portraits"
+  - portraits
 tags:
-  - "private_portraits"
+  - private_portraits
 de:
+  weight: 36
   description: |-
     Werkname: Poul\
     Materialien: patinierter Gips\
     Höhe: oversize\
     Standort: studio
 en:
+  weight: 36
   description: |-
     Name: Poul\
     Materials: Patinated plaster\

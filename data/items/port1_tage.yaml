@@ -1,29 +1,35 @@
-id: "port1_tage"
-name: "Tage Vangaard"
-weight: 80
+lang:
+  - da
+  - de
+  - en
+weight: 25
+id: port1_tage
+name: Tage Vangaard
 description: |-
   Værknavn: Tage Vangaard\
   Materialer: bronze\
   Højde: oversize\
   Placering: Textilforum, Herning
 images:
-  - "/images/port1_tage.jpg"
+  - /images/port1_tage.jpg
 thumbnail:
-  image: "/images/port1_tage.jpg"
+  image: /images/port1_tage.jpg
   x: 0.4048
   y: 0.225
   size: 0.3792
 collections:
-  - "portraits"
+  - portraits
 tags:
-  - "official_portraits"
+  - official_portraits
 de:
+  weight: 25
   description: |-
     Werkname: Tage Vangaard\
     Materialien: Bronze\
     Höhe: oversize\
     Standort: Textilforum, Herning
 en:
+  weight: 25
   description: |-
     Name: Tage Vangaard\
     Materials: Bronze\

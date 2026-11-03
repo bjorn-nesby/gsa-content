@@ -1,0 +1,23 @@
+lang:
+  - da
+  - de
+  - en
+weight: 41
+id: heads_up_item
+name: HEADS UP!
+description: Brændt ler, jern, PU skum, 3 x 3 m., udstillet 2016, 2018, 2019. Solgt til Rebildcentret.
+images:
+  - /images/Gudrun Steen-Andersen_ansøgning_ cv_billeddokumentation 2018-5.jpg
+  - /images/Heads-up! - Silkeborg Bad.JPG
+thumbnail: null
+collections:
+  - heads_up
+tags: []
+de:
+  weight: 41
+  name: HEADS UP!
+  description: ''
+en:
+  weight: 41
+  name: HEADS UP!
+  description: ''

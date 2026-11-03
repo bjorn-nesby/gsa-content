@@ -1,19 +1,25 @@
-id: "port2_simon_as_child"
-name: "Simon (som lille)"
-weight: 1080
-description: ""
+lang:
+  - da
+  - de
+  - en
+weight: 37
+id: port2_simon_as_child
+name: Simon (som lille)
+description: ''
 images:
-  - "/images/port2_simon_lille.jpg"
+  - /images/port2_simon_lille.jpg
 thumbnail:
-  image: "/images/port2_simon_lille.jpg"
+  image: /images/port2_simon_lille.jpg
   x: 0.0833
   y: 0.0357
   size: 0.868
 collections:
-  - "portraits"
+  - portraits
 tags:
-  - "private_portraits"
+  - private_portraits
 de:
-  name: "Simon (als Kind)"
+  weight: 37
+  name: Simon (als Kind)
 en:
-  name: "Simon (as a child)"
+  weight: 37
+  name: Simon (as a child)

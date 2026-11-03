@@ -1,29 +1,35 @@
-id: "port2_jess"
-name: "Jessy"
-weight: 1020
+lang:
+  - da
+  - de
+  - en
+weight: 33
+id: port2_jess
+name: Jessy
 description: |-
   Værknavn: Jessy\
   Materialer: polykrom gips\
   Højde: oversize\
   Placering: privateje
 images:
-  - "/images/port2_jess.jpg"
+  - /images/port2_jess.jpg
 thumbnail:
-  image: "/images/port2_jess.jpg"
+  image: /images/port2_jess.jpg
   x: 0.05
   y: 0.0323
   size: 0.7807
 collections:
-  - "portraits"
+  - portraits
 tags:
-  - "private_portraits"
+  - private_portraits
 de:
+  weight: 33
   description: |-
     Werkname: Jessy\
     Materialien: Polychrom Gips\
     Höhe: oversize\
     Standort: privatbesitz
 en:
+  weight: 33
   description: |-
     Name: Jessy\
     Materials: Polychrome plaster\

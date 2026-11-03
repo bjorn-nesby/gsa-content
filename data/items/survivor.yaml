@@ -1,28 +1,34 @@
-id: "survivor"
-name: "Overlever"
-weight: 50
+lang:
+  - da
+  - de
+  - en
+weight: 19
+id: survivor
+name: Overlever
 description: |-
   Værknavn: Overlever\
   Materialer: voks\
   Højde: 95 cm u/sokkel
 images:
-  - "/images/frie_depro_overlever.jpg"
+  - /images/frie_depro_overlever.jpg
 thumbnail:
-  image: "/images/frie_depro_overlever.jpg"
+  image: /images/frie_depro_overlever.jpg
   x: 0.3158
   y: 0.08
   size: 0.5557
 collections:
-  - "de_profundis"
+  - de_profundis
 tags: []
 de:
-  name: "Überleber"
+  weight: 19
+  name: Überleber
   description: |-
     Werkname: Überleber\
     Materialien: Wachs\
     Höhe: ~ 95 cm
 en:
-  name: "Survivor"
+  weight: 19
+  name: Survivor
   description: |-
     Name: Survivor\
     Materials: wax\

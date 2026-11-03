@@ -1,0 +1,18 @@
+lang:
+  - da
+  - de
+  - en
+weight: 132
+short_name: satellite
+name: Satellite
+sections:
+  - free_works
+text: Satellite er navnet på min hængeskulptur, der i et syvmilespring synes at have hævet sig op over verdens vrimmel - måske for at kunne danne sig et overblik over eller finde et mønster i det liv, der udspiller sig i jordhøjde.
+de:
+  weight: 132
+  name: Satellite
+  text: ''
+en:
+  weight: 132
+  name: Satellite
+  text: ''

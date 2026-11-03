@@ -1,15 +1,24 @@
-id: "port_karin_michaelis"
-name: "Karin Michaëlis"
-weight: 55
-description: "Karin Michaëlis"
+lang:
+  - da
+weight: 20
+id: port_karin_michaelis
+name: Karin Michaëlis
+description: |-
+  Værknavn: Karin Michaëlis
+
+  Materialer: bronze
+
+  Højde: oversize
+
+  Placering: Karin Michaëlis Plads, Randers.
 images:
-  - "/images/2x_karin_michaelis.jpg"
+  - /images/2x_karin_michaelis.jpg
 thumbnail:
-  image: "/images/2x_karin_michaelis.jpg"
+  image: /images/2x_karin_michaelis.jpg
   x: 0.0833
   y: 0.02
   size: 0.8695
 collections:
-  - "portraits"
+  - portraits
 tags:
-  - "official_portraits"
+  - official_portraits

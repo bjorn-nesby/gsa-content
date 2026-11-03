@@ -1,10 +1,16 @@
-short_name: "on_the_edge"
-name: "På Kanten"
+lang:
+  - da
+  - de
+  - en
 weight: 120
+short_name: on_the_edge
+name: På Kanten
 sections:
-  - "commissions"
-text: ""
+  - commissions
+text: Skulpturgruppen På Kanten / On the Edge består af yin og yang, en konkav/konveks form, en dynamik og en ro, som komplementerer hinanden og tilsammen giver mulighed for indholdsmæssig fri fortolkning af begrebet ’point of no return’.
 de:
-  name: "Am Rande"
+  name: Am Rande
+  text: ''
 en:
-  name: "On the Edge"
+  name: On the Edge
+  text: ''

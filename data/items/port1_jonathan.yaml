@@ -1,27 +1,33 @@
-id: "port1_jonathan"
-name: "Jonathan Motzfeldt"
-weight: 100
+lang:
+  - da
+  - de
+  - en
+weight: 28
+id: port1_jonathan
+name: Jonathan Motzfeldt
 description: |-
   Værknavn: Jonathan Motzfeldt\
   Materialer: bronze\
   Placering: Nuuk, Grønland
 images:
-  - "/images/port1_jonathan.jpg"
+  - /images/port1_jonathan.jpg
 thumbnail:
-  image: "/images/port1_jonathan.jpg"
-  x: 0.0
+  image: /images/port1_jonathan.jpg
+  x: 0
   y: 0.0408
   size: 0.97
 collections:
-  - "portraits"
+  - portraits
 tags:
-  - "official_portraits"
+  - official_portraits
 de:
+  weight: 28
   description: |-
     Werkname: Jonathan Motzfeldt\
     Materialien: Bronze\
     Standort: Nuuk, Greenland
 en:
+  weight: 28
   description: |-
     Name: Jonathan Motzfeldt\
     Materials: Bronze\

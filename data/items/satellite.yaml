@@ -1,0 +1,23 @@
+lang:
+  - da
+  - de
+  - en
+weight: 42
+id: satellite
+name: Satellite
+description: Akryl/ 2000 x 1026 x 1539 mm / 2016
+images:
+  - /images/Satellit.jpg
+  - /images/Satellite.jpg
+thumbnail: null
+collections:
+  - satellite
+tags: []
+de:
+  weight: 42
+  name: Satellite
+  description: ''
+en:
+  weight: 42
+  name: Satellite
+  description: ''

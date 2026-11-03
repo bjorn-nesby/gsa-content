@@ -1,28 +1,34 @@
-id: "guard"
-name: "Vogter"
-weight: 40
+lang:
+  - da
+  - de
+  - en
+weight: 17
+id: guard
+name: Vogter
 description: |-
   Værknavn: Vogter\
   Materialer: voks\
   Højde: 125 cm u/sokkel
 images:
-  - "/images/frie_depro_vogter.jpg"
+  - /images/frie_depro_vogter.jpg
 thumbnail:
-  image: "/images/frie_depro_vogter.jpg"
-  x: 0.0
+  image: /images/frie_depro_vogter.jpg
+  x: 0
   y: 0.0556
   size: 0.8436
 collections:
-  - "de_profundis"
+  - de_profundis
 tags: []
 de:
-  name: "Hüter"
+  weight: 17
+  name: Hüter
   description: |-
     Werkname: Hüter\
     Materialien: Wachs\
     Höhe: ~ 125 cm
 en:
-  name: "Guard"
+  weight: 17
+  name: Guard
   description: |-
     Name: Guard\
     Materials: wax\

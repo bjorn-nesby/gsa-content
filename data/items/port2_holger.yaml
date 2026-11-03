@@ -1,29 +1,35 @@
-id: "port2_holger"
-name: "Holger Hansen"
-weight: 1010
+lang:
+  - da
+  - de
+  - en
+weight: 32
+id: port2_holger
+name: Holger Hansen
 description: |-
   Værknavn: Holger\
   Materialer: ler\
   Højde: oversize\
   Placering: værksted
 images:
-  - "/images/port2_holger.jpg"
+  - /images/port2_holger.jpg
 thumbnail:
-  image: "/images/port2_holger.jpg"
-  x: 0.0
+  image: /images/port2_holger.jpg
+  x: 0
   y: 0.0417
-  size: 1.0
+  size: 1
 collections:
-  - "portraits"
+  - portraits
 tags:
-  - "private_portraits"
+  - private_portraits
 de:
+  weight: 32
   description: |-
     Werkname: Holger\
     Materialien: Ton\
     Höhe: oversize\
     Standort: studio
 en:
+  weight: 32
   description: |-
     Name: Holger\
     Materials: Clay\

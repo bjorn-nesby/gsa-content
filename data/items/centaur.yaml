@@ -1,28 +1,34 @@
-id: "centaur"
-name: "Kentaur"
-weight: 10
+lang:
+  - da
+  - de
+  - en
+weight: 6
+id: centaur
+name: Kentaur
 description: |-
   Værknavn: Kentaur\
   Materialer: zink, kobber\
   Højde: 200 cm u/sokkel
 images:
-  - "/images/frie_kentaur.jpg"
-  - "/images/frie_kentaur2.jpg"
+  - /images/frie_kentaur.jpg
+  - /images/frie_kentaur2.jpg
 thumbnail:
-  image: "/images/frie_kentaur.jpg"
+  image: /images/frie_kentaur.jpg
   x: 0.3667
   y: 0.0759
   size: 0.3545
 collections:
-  - "centaur"
+  - centaur
 tags: []
 de:
+  weight: 6
   description: |-
     Werkname: Kentaur\
     Materialien: Zink und Kupfer\
     Höhe: 200 cm
 en:
-  name: "Centaur"
+  weight: 6
+  name: Centaur
   description: |-
     Name: Centaur\
     Materials: Zink and copper\

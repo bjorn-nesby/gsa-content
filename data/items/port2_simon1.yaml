@@ -1,29 +1,35 @@
-id: "port2_simon1"
-name: "Anders"
-weight: 1040
+lang:
+  - da
+  - de
+  - en
+weight: 35
+id: port2_simon1
+name: Anders
 description: |-
   Værknavn: Anders\
   Materialer: ler\
   Højde: oversize\
   Placering: værksted
 images:
-  - "/images/port2_simon.jpg"
+  - /images/port2_simon.jpg
 thumbnail:
-  image: "/images/port2_simon.jpg"
-  x: 0.0
+  image: /images/port2_simon.jpg
+  x: 0
   y: 0.0435
-  size: 1.0
+  size: 1
 collections:
-  - "portraits"
+  - portraits
 tags:
-  - "private_portraits"
+  - private_portraits
 de:
+  weight: 35
   description: |-
     Werkname: Anders\
     Materialien: Ton\
     Höhe: oversize\
     Standort: studio
 en:
+  weight: 35
   description: |-
     Name: Anders\
     Materials: Clay\

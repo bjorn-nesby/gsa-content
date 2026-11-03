@@ -1,28 +1,34 @@
-id: "in_the_beginning"
-name: "I Begyndelsen"
-weight: 100
+lang:
+  - da
+  - de
+  - en
+weight: 27
+id: in_the_beginning
+name: I Begyndelsen
 description: |-
   Værknavn: I Begyndelsen\
   Materialer: voks\
   Højde: 220 cm u/sokkel
 images:
-  - "/images/frie_depro_begyndelsen.jpg"
+  - /images/frie_depro_begyndelsen.jpg
 thumbnail:
-  image: "/images/frie_depro_begyndelsen.jpg"
+  image: /images/frie_depro_begyndelsen.jpg
   x: 0.3387
   y: 0.1452
   size: 0.2563
 collections:
-  - "de_profundis"
+  - de_profundis
 tags: []
 de:
-  name: "Am Anfang"
+  weight: 27
+  name: Am Anfang
   description: |-
     Werkname: Am Anfang\
     Materialien: Wachs\
     Höhe: 220 cm
 en:
-  name: "In the Beginning"
+  weight: 27
+  name: In the Beginning
   description: |-
     Name: In the Beginning\
     Materials: wax\

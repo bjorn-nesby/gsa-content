@@ -1,27 +1,33 @@
-id: "port1_kaj_birksted"
-name: "Kaj Birksted"
-weight: 120
+lang:
+  - da
+  - de
+  - en
+weight: 31
+id: port1_kaj_birksted
+name: Kaj Birksted
 description: |-
   Værknavn: Kaj Birksted\
   Materialer: bronze\
   Placering: Churchillparken,København
 images:
-  - "/images/port1_kaj_birksted.jpg"
+  - /images/port1_kaj_birksted.jpg
 thumbnail:
-  image: "/images/port1_kaj_birksted.jpg"
+  image: /images/port1_kaj_birksted.jpg
   x: 0.1
   y: 0.0357
   size: 0.7807
 collections:
-  - "portraits"
+  - portraits
 tags:
-  - "official_portraits"
+  - official_portraits
 de:
+  weight: 31
   description: |-
     Werkname: Kaj Birksted\
     Materialien: Bronze\
     Standort: Churchillpark,Kopenhagen
 en:
+  weight: 31
   description: |-
     Name: Kaj Birksted\
     Materials: Bronze\

@@ -1,28 +1,34 @@
-id: "elf_circle"
-name: "Ecce Homo"
-weight: 5
+lang:
+  - da
+  - de
+  - en
+weight: 1
+id: elf_circle
+name: Ecce Homo
 description: |-
   Værknavn: Ecce Homo\
   Materialer: voks\
   Højde: 5 skulpturer, 220 cm u/sokkel, Ø 300 cm\
   Placering: Bronzeeksemplar deponeret på støberiet Strrassacker
 images:
-  - "/images/frie_depro_ellekreds.jpg"
+  - /images/frie_depro_ellekreds.jpg
 thumbnail:
-  image: "/images/frie_depro_ellekreds.jpg"
+  image: /images/frie_depro_ellekreds.jpg
   x: 0.5
   y: 0.1569
   size: 0.257
 collections:
-  - "de_profundis"
+  - de_profundis
 tags: []
 de:
+  weight: 1
   description: |-
     Werkname: Ecce Homo\
     Materialien: Wachs\
     Höhe: 5 skulpturen, 220 cm. Ø 300 cm\
     Standort: Bronzeexemplar in der Strassacker-Gießerei hinterlegt
 en:
+  weight: 1
   description: |-
     Name: Ecce Homo\
     Materials: wax\

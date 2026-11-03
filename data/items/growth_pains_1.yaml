@@ -1,30 +1,36 @@
-id: "growth_pains_1"
-name: "Vokseværk"
-weight: 10
+lang:
+  - da
+  - de
+  - en
+weight: 8
+id: growth_pains_1
+name: Vokseværk
 description: |-
   Værknavn: Vokseværk\
   Materialer: bronze\
   Højde: 160 cm u/sokkel\
   Placering: Musikhushaven, Århus
 images:
-  - "/images/udsmyk_vokse.jpg"
+  - /images/udsmyk_vokse.jpg
 thumbnail:
-  image: "/images/udsmyk_vokse.jpg"
+  image: /images/udsmyk_vokse.jpg
   x: 0.1
   y: 0.0588
   size: 0.7807
 collections:
-  - "growth_pains"
+  - growth_pains
 tags: []
 de:
-  name: "Wachstumsschmerzen"
+  weight: 8
+  name: Wachstumsschmerzen
   description: |-
     Werkname: Wachstumsschmerzen\
     Materialien: Bronze\
     Höhe: 160 cm\
     Standort: Garten des Aarhuser Musikhauses
 en:
-  name: "Growing Pains"
+  weight: 8
+  name: Growing Pains
   description: |-
     Name: Growing Pains\
     Materials: Bronze\

@@ -1,34 +1,40 @@
-id: "udsmyk_enhjorn"
-name: "Enhjørning"
-weight: 10
+lang:
+  - da
+  - de
+  - en
+weight: 4
+id: udsmyk_enhjorn
+name: Enhjørning
 description: |-
   Værknavn: Enhjørning\
   Materialer: bronze\
   Højde: ca.150 cm\
   Placering: Steno Museet, Århus
 images:
-  - "/images/udsmyk_enhjoerning_01.jpg"
-  - "/images/udsmyk_enhjoerning_02.jpg"
-  - "/images/udsmyk_enhjoerning_03.jpg"
-  - "/images/udsmyk_enhjoerning_04.jpg"
-  - "/images/udsmyk_enhjoerning_05.jpg"
+  - /images/udsmyk_enhjoerning_01.jpg
+  - /images/udsmyk_enhjoerning_02.jpg
+  - /images/udsmyk_enhjoerning_03.jpg
+  - /images/udsmyk_enhjoerning_04.jpg
+  - /images/udsmyk_enhjoerning_05.jpg
 thumbnail:
-  image: "/images/udsmyk_enhjoerning_01.jpg"
+  image: /images/udsmyk_enhjoerning_01.jpg
   x: 0.08
   y: 0.0556
   size: 0.6208
 collections:
-  - "unicorn"
+  - unicorn
 tags: []
 de:
-  name: "Einhörnchen"
+  weight: 4
+  name: Einhörnchen
   description: |-
     Werkname: Einhörnchen\
     Materialien: Bronze\
     Höhe: 150cm\
     Standort: Steno Museum, Aarhus
 en:
-  name: "Unicorn"
+  weight: 4
+  name: Unicorn
   description: |-
     Name: Unicorn\
     Materials: Bronze\

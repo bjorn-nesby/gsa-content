@@ -1,28 +1,35 @@
-id: "shadows"
-name: "Skygger"
-weight: 70
+lang:
+  - da
+  - de
+  - en
+weight: 22
+id: shadows
+name: Skygger
 description: |-
-  Værknavn: Skygger\
-  Materialer: voks\
-  Højde: 5 skulpturer, 220 cm u/sokkel
+  Værknavn: Skygger  
+  Materialer: voks på blød plade  
+  Relief 244 X 366 cm  
+  Fotograf: Kirsten Nijkamp
 images:
-  - "/images/frie_depro_skygger.jpg"
+  - /images/frie_depro_skygger.jpg
 thumbnail:
-  image: "/images/frie_depro_skygger.jpg"
+  image: /images/frie_depro_skygger.jpg
   x: 0.7548
   y: 0.4483
   size: 0.2061
 collections:
-  - "de_profundis"
+  - de_profundis
 tags: []
 de:
-  name: "Schatten"
+  weight: 22
+  name: Schatten
   description: |-
     Werkname: Schatten\
     Materialien: Wachs\
     Höhe: 5 skulpturen, 220 cm
 en:
-  name: "Shadows"
+  weight: 22
+  name: Shadows
   description: |-
     Name: Shadows\
     Materials: wax\

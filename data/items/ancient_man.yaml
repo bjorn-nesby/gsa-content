@@ -1,28 +1,34 @@
-id: "ancient_man"
-name: "Det Gamle Menneske"
-weight: 60
+lang:
+  - da
+  - de
+  - en
+weight: 21
+id: ancient_man
+name: Det Gamle Menneske
 description: |-
   Værknavn: Det Gamle Menneske\
   Materialer: voks\
   Højde: 100 cm u/sokkel
 images:
-  - "/images/frie_depro_det_gamle.jpg"
+  - /images/frie_depro_det_gamle.jpg
 thumbnail:
-  image: "/images/frie_depro_det_gamle.jpg"
+  image: /images/frie_depro_det_gamle.jpg
   x: 0.0286
   y: 0.0217
   size: 0.8977
 collections:
-  - "de_profundis"
+  - de_profundis
 tags: []
 de:
-  name: "Der Alte Mensch"
+  weight: 21
+  name: Der Alte Mensch
   description: |-
     Werkname: Der Alte Mensch\
     Materialien: Wachs\
     Höhe: ~ 100 cm
 en:
-  name: "Ancient Man"
+  weight: 21
+  name: Ancient Man
   description: |-
     Name: Ancient Man\
     Materials: wax\

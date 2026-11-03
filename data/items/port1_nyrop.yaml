@@ -1,29 +1,35 @@
-id: "port1_nyrop"
-name: "H. Nyrop-Christensen"
-weight: 40
+lang:
+  - da
+  - de
+  - en
+weight: 18
+id: port1_nyrop
+name: H. Nyrop-Christensen
 description: |-
   Værknavn: H. Nyrop-Christensen\
   Materialer: bronze\
   Højde: oversize\
   Placering: Den Gamle By, Århus
 images:
-  - "/images/port1_nyrop.jpg"
+  - /images/port1_nyrop.jpg
 thumbnail:
-  image: "/images/port1_nyrop.jpg"
+  image: /images/port1_nyrop.jpg
   x: 0.1111
-  y: 0.0
+  y: 0
   size: 0.7002
 collections:
-  - "portraits"
+  - portraits
 tags:
-  - "official_portraits"
+  - official_portraits
 de:
+  weight: 18
   description: |-
     Werkname: H. Nyrop-Christensen\
     Materialien: Bronze\
     Höhe: oversize\
     Standort: Kleinstadtmuseum Dänemarks
 en:
+  weight: 18
   description: |-
     Name: H. Nyrop-Christensen\
     Materials: Bronze\
