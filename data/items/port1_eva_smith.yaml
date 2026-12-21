@@ -18,8 +18,6 @@ thumbnail:
   y: 0.02
   size: 0.8438
 collections:
-  - portraits
-tags:
   - official_portraits
 de:
   weight: 29

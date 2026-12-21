@@ -10,7 +10,7 @@ text: |-
   | Telefon | +45 21953027 <br>+45 21719018 |
 weight: 10
 section: "contact"
-tags: []
+contact_form: true
 de:
   text: |-
     |  |  |

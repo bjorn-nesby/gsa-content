@@ -12,7 +12,6 @@ images:
 thumbnail: null
 collections:
   - satellite
-tags: []
 de:
   weight: 42
   name: Satellite

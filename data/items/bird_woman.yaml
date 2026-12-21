@@ -1,31 +1,37 @@
-id: "bird_woman"
-name: "Fuglekvinde"
+lang:
+  - da
+  - de
+  - en
 weight: 10
+id: bird_woman
+name: Fuglekvinde
 description: |-
-  Værknavn: Fuglekvinde\
-  Materialer: kobber\
-  Højde: 250 cm u/sokkel
+  Værknavn: Fuglekvinde  
+  Materialer: kobber  
+  Højde: 250 cm u/sokkel  
+  Placering: HK domicil, København
 images:
-  - "/images/frie_fugle_1.jpg"
-  - "/images/frie_fugle_2.jpg"
-  - "/images/frie_fugle_3.jpg"
+  - /images/frie_fugle_1.jpg
+  - /images/frie_fugle_2.jpg
+  - /images/frie_fugle_3.jpg
 thumbnail:
-  image: "/images/frie_fugle_1.jpg"
+  image: /images/frie_fugle_1.jpg
   x: 0.1556
   y: 0.0794
   size: 0.7068
 collections:
-  - "bird_woman"
-tags: []
+  - bird_woman
 de:
-  name: "Vogelfrau"
+  name: Vogelfrau
   description: |-
     Werkname: Vogelfrau\
     Materialien: Kupfer\
     Höhe: 250 cm
+    Ort: HK domicil, København
 en:
-  name: "Bird Woman"
+  name: Bird Woman
   description: |-
     Name: Bird Woman\
     Materials: Copper\
     Height: 250 cm
+    Site: HK domicil, København

@@ -7,8 +7,9 @@ id: seeress
 name: Seerske
 description: |-
   Værknavn: Seerske\
-  Materialer: voks\
+  Materialer: voks & bronze\
   Højde: 80 cm u/sokkel
+  Placering: privateje / Karin Salling
 images:
   - /images/frie_depro_seerske.jpg
 thumbnail:
@@ -18,18 +19,19 @@ thumbnail:
   size: 0.6899
 collections:
   - de_profundis
-tags: []
 de:
   weight: 15
   name: Seherin
   description: |-
     Werkname: Seherin\
-    Materialien: Wachs\
-    Höhe: ~ 80 cm
+    Materialien: Wachs & Bronze\
+    Höhe: \~ 80 cm
+    Ort: Privateigentum / Karin Salling
 en:
   weight: 15
   name: Seeress
   description: |-
     Name: Seeress\
-    Materials: wax\
-    Height: ~ 80 cm
+    Materials: wax & bronze\
+    Height: \~ 80 cm
+    Site: privately owned / Karin Salling

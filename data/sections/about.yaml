@@ -1,7 +1,7 @@
 short_name: "about"
-name: "Om"
-weight: 20
+name: "CV"
+weight: 90
 de:
-  name: "Über"
+  name: "CV"
 en:
-  name: "About"
+  name: "CV"

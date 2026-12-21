@@ -1,0 +1,9 @@
+short_name: "private_portraits"
+name: "Private portrætter"
+weight: 20
+sections:
+  - "portraits"
+de:
+  name: "Private Porträts"
+en:
+  name: "Private Porträts"

@@ -21,8 +21,6 @@ thumbnail:
   y: 0.0435
   size: 1
 collections:
-  - portraits
-tags:
   - private_portraits
 de:
   weight: 39

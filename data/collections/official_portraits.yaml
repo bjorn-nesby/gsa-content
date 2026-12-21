@@ -1,7 +1,9 @@
 short_name: "official_portraits"
 name: "Officielle portrætter"
 weight: 10
+sections:
+  - "portraits"
 de:
-  name: "Offizielle Portraits"
+  name: "Offizielle Porträts"
 en:
   name: "Official Portraits"

@@ -1,7 +1,8 @@
 short_name: "videos"
 name: "Video"
-weight: 60
+weight: 50
 de:
   name: "Videos"
 en:
   name: "Videos"
+show_full: true

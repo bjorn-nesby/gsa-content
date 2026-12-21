@@ -12,7 +12,6 @@ images:
 thumbnail: null
 collections:
   - heads_up
-tags: []
 de:
   weight: 41
   name: HEADS UP!

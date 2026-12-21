@@ -7,7 +7,7 @@ id: on_the_edge_1
 name: På Kanten
 description: |-
   Værknavn: På Kanten\
-  Materialer: voks\
+  Materialer: voks & bronze\
   Højde: 2 skulpturer, 120 cm u/sokkel\
   Placering: Mathilde Fibigers Plads, Aarhus
 images:
@@ -21,13 +21,12 @@ thumbnail:
   size: 0.6537
 collections:
   - on_the_edge
-tags: []
 de:
   weight: 12
   name: Am Rande
   description: |-
     Werkname: Am Rande\
-    Materialien: Wachs\
+    Materialien: Wachs & Bronze\
     Höhe: 2 skulpturen, 120 cm\
     Standort: Mathilde Fibigers Plads, Aarhus
 en:
@@ -35,6 +34,6 @@ en:
   name: On the Edge
   description: |-
     Name: On the Edge\
-    Materials: wax\
+    Materials: wax & bronze\
     Height: 2 sculptures, 120 cm\
     Location: Mathilde Fibigers Plads, Aarhus
