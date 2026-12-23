@@ -1,0 +1,21 @@
+lang:
+  - da
+  - de
+  - en
+weight: 131
+short_name: portrait_video
+name: Portræt af Gudrun Steen-Andersen
+subtitle: Portræt lavet i forbindelse med overrækkelse af hæderslegat, se hele artiklen [her](https://nielsen-legat.dk/gudrun-steen-andersen/)
+section: videos
+in_index: true
+slides:
+  - image: ''
+    video: https://vimeo.com/953937614?fl=pl&fe=sh
+de:
+  weight: 131
+  name: Porträt von Gudrun Steen-Andersen
+  subtitle: ''
+en:
+  weight: 131
+  name: Portrait of Gudrun Steen-Andersen
+  subtitle: ''

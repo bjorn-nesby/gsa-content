@@ -1,13 +1,19 @@
 lang:
   - da
+  - de
+  - en
 weight: 130
 short_name: perpetuum_installation
-name: 'Perpetuum Mobile: Installations-version'
-subtitle: ''
+name: Perpetuum Mobile
+subtitle: "Perpetuum Mobile har sin egen YouTube-kanal, som du kan [besøge her](https://www.youtube.com/@perpetuummobile2471/)"
 section: videos
 in_index: true
 slides:
   - image: ''
-    video: https://www.youtube.com/embed/9QLaBrDwTOg
-  - image: ''
-    video: https://www.youtube.com/embed/8mcQ5fOKRdA
+    video: https://www.youtube.com/watch?v=m2G5buIyr5Y
+de:
+  name: "Perpetuum Mobile"
+  subtitle: "Perpetuum Mobile hat einen eigenen YouTube-Kanal, den Sie [hier besuchen](https://www.youtube.com/@perpetuummobile2471/) können"
+en:
+  name: "Perpetuum Mobile"
+  subtitle: "Perpetuum Mobile has a dedicated YouTube channel that you can [visit here](https://www.youtube.com/@perpetuummobile2471/)"
